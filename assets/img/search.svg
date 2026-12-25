@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#08755e" opacity=".19"/></pattern>
+    <linearGradient id="face" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#97edd7"/></linearGradient>
+  </defs>
+  <path fill="#dcf6ee" d="M0 0h400v226H0z"/>
+  <path fill="url(#dots)" d="M0 0h400v226H0z"/>
+  <g stroke="#08755e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="url(#face)">
+    <g fill="none">
+      <path d="m-12 85 85-21 52 98 75-53 67-59 66 85 77-40M73 64l127 45 133 26-73 52-60-78M125 162l135 25M333 135l87 58M125 162l-136 40"/>
+      <path stroke-dasharray="4 5" opacity=".7" d="m42-5 31 69 194-14 72-61M73 64 4 159M267 50l-7 137 17 55M125 162l-24 90"/>
+    </g>
+    <circle cx="200" cy="115" r="49" fill="#14b795"/>
+    <circle cx="200" cy="108" r="49"/>
+    <circle cx="200" cy="97" r="13" fill="#14b795"/>
+    <path fill="#14b795" d="M176 132c0-25 48-25 48 0Z"/>
+    <circle cx="73" cy="68" r="18" fill="#08755e"/><circle cx="73" cy="64" r="18" fill="url(#face)"/>
+    <circle cx="125" cy="166" r="24" fill="#08755e"/><circle cx="125" cy="162" r="24" fill="#14b795"/>
+    <circle cx="267" cy="54" r="17" fill="#08755e"/><circle cx="267" cy="50" r="17" fill="url(#face)"/>
+    <circle cx="333" cy="139" r="21" fill="#08755e"/><circle cx="333" cy="135" r="21" fill="#14b795"/>
+    <circle cx="260" cy="191" r="12" fill="#08755e"/><circle cx="260" cy="187" r="12" fill="url(#face)"/>
+  </g>
+</svg>

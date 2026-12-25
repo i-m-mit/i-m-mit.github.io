@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#b84b19" opacity=".19"/></pattern>
+    <linearGradient id="face" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffbd8d"/></linearGradient>
+  </defs>
+  <path fill="#ffebda" d="M0 0h400v226H0z"/>
+  <path fill="url(#dots)" d="M0 0h400v226H0z"/>
+  <g stroke="#b84b19" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="url(#face)">
+    <g fill="none">
+      <path d="M-10 45h94q16 0 16 16v36q0 16 16 16h165q16 0 16-16V61q0-16 16-16h97M-10 180h94q16 0 16-16v-35q0-16 16-16m165 0q16 0 16 16v35q0 16 16 16h97"/>
+      <path stroke-dasharray="5 5" d="M-10 113h420"/>
+    </g>
+    <rect x="142" y="62" width="116" height="116" rx="28" fill="#ff803f"/>
+    <rect x="142" y="50" width="116" height="116" rx="28"/>
+    <path stroke="#b84b19" stroke-width="7" fill="none" d="m180 94-16 14 16 14m40-28 16 14-16 14m-14-36-12 44"/>
+    <g id="node"><rect width="34" height="34" x="42" y="31" rx="10" fill="#ff803f"/><rect width="34" height="34" x="42" y="27" rx="10"/><circle cx="59" cy="44" r="6" fill="#ff803f"/></g>
+    <use href="#node" y="135"/><use href="#node" x="280"/><use href="#node" x="280" y="135"/>
+  </g>
+</svg>

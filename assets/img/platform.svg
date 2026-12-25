@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#2144ce" opacity=".19"/></pattern>
+    <linearGradient id="face" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b1c5ff"/></linearGradient>
+  </defs>
+  <path fill="#e6ecff" d="M0 0h400v226H0z"/>
+  <path fill="url(#dots)" d="M0 0h400v226H0z"/>
+  <g stroke="#2144ce" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="url(#face)">
+    <path fill="none" opacity=".55" stroke-dasharray="4 5" d="m-10 40 420 210M-10 185 410-25M-10-25l420 210M-10 250 410 40"/>
+    <g id="layer">
+      <path fill="#426aff" d="M104 143v12q0 5 8 9l77 38q11 6 22 0l77-38q8-4 8-9v-12Z"/>
+      <path d="M111 136q-14 7 0 14l78 39q11 5 22 0l78-39q14-7 0-14l-78-39q-11-5-22 0Z"/>
+      <path stroke="white" stroke-width="3" d="m126 163 7 3.5m6 3 2 1"/>
+    </g>
+    <use href="#layer" y="-38"/>
+    <use href="#layer" y="-76"/>
+    <g fill="#426aff" stroke="none" transform="translate(200 69) scale(1 .62)">
+      <path d="M-5-41Q0-5 38 0 0 5-5 41-10 5-48 0-10-5-5-41Z"/>
+      <path d="M27-45Q30-28 47-26 30-23 27-7 24-23 7-26 24-28 27-45Z"/>
+    </g>
+  </g>
+</svg>
